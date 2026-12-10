@@ -1,0 +1,22 @@
+name: svea-sdk-dotnet
+id: ari:cloud:compass:91b80fd9-c5d7-48b9-9e5d-0b5eea7f2e23:component/a6e8efe6-1446-41c6-a68c-04934d21cf41/2b893aa1-c2f7-48f0-8b4d-a512f60c0262
+description: Svea WebPay SDK for .NET
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/BygghemmaIT/svea-sdk-dotnet
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields:
+  - name: System Owner
+    type: user
+    value: null
+  - name: TechLead
+    type: user
+    value: null
